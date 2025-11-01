@@ -32,11 +32,18 @@ export default function Header() {
             <h3 className="italic text-left hidden text-zinc-500 lg:block">
                 A non-custodial, permissionless NFT Marketplace
             </h3>
-            <a href="/cake-nft" className="flex items-center gap-1 text-zinc-800">
-                <h1 className="flex items-center justify-center gap-1 px-4 py-2 bg-zinc-100 hover:bg-zinc-200 text-zinc-800 rounded-md shadow-sm transition-colors duration-200 border border-zinc-300">
-                    Cake NFT
-                </h1>
-            </a>
+            <div className="flex items-center gap-2">
+                <a href="/cake-nft" className="flex items-center gap-1 text-zinc-800">
+                    <h1 className="flex items-center justify-center gap-1 px-4 py-2 bg-zinc-100 hover:bg-zinc-200 text-zinc-800 rounded-md shadow-sm transition-colors duration-200 border border-zinc-300">
+                        Cake NFT
+                    </h1>
+                </a>
+                <a href="/pixel-art" className="flex items-center gap-1 text-zinc-800">
+                    <h1 className="flex items-center justify-center gap-1 px-4 py-2 bg-purple-100 hover:bg-purple-200 text-purple-800 rounded-md shadow-sm transition-colors duration-200 border border-purple-300">
+                        Pixel Art
+                    </h1>
+                </a>
+            </div>
             <div className="flex items-center gap-4">
                 <ConnectButton />
             </div>
